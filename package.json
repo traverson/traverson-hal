@@ -56,7 +56,7 @@
   "devDependencies": {
     "chai": "4.5.0",
     "commitlint-config-traverson": "1.0.94",
-    "cz-conventional-changelog": "3.3.0",
+    "cz-conventional-changelog": "6.1.0",
     "grunt": "1.6.3",
     "grunt-browserify": "6.0.0",
     "grunt-cli": "1.5.0",
